@@ -4,15 +4,15 @@
     "url": "https://www.whitney.rip",
     "icon": "https://icons.duckduckgo.com/ip3/www.whitney.rip.ico",
     "slug": "pws-homepage",
-    "status": "up",
-    "uptime": "97.71%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "down",
+    "uptime": "97.72%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "96.77%",
     "time": 445,
     "timeDay": 520,
-    "timeWeek": 394,
+    "timeWeek": 442,
     "timeMonth": 409,
     "timeYear": 430,
     "dailyMinutesDown": {
@@ -40,7 +40,8 @@
       "2026-08-27": 139,
       "2026-08-26": 420,
       "2026-09-01": 116,
-      "2026-10-22": 18
+      "2026-10-22": 18,
+      "2026-12-19": 3
     }
   },
   {
@@ -48,17 +49,17 @@
     "url": "https://jake.runyan.dev",
     "icon": "https://icons.duckduckgo.com/ip3/jake.runyan.dev.ico",
     "slug": "jake-runyan-portfolio",
-    "status": "up",
-    "uptime": "94.05%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "down",
+    "uptime": "94.06%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "96.78%",
-    "time": 314,
+    "time": 315,
     "timeDay": 220,
-    "timeWeek": 196,
+    "timeWeek": 217,
     "timeMonth": 203,
-    "timeYear": 310,
+    "timeYear": 309,
     "dailyMinutesDown": {
       "2026-03-17": 247,
       "2026-03-26": 153,
@@ -83,7 +84,8 @@
       "2026-06-11": 396,
       "2026-08-27": 139,
       "2026-08-26": 415,
-      "2026-09-01": 111
+      "2026-09-01": 111,
+      "2026-12-19": 3
     }
   },
   {
@@ -91,15 +93,15 @@
     "url": "https://jakesphotos.whitney.rip",
     "icon": "https://icons.duckduckgo.com/ip3/jakesphotos.whitney.rip.ico",
     "slug": "jake-runyan-photography",
-    "status": "up",
-    "uptime": "84.89%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "status": "down",
+    "uptime": "84.91%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "80.84%",
-    "time": 408,
+    "time": 409,
     "timeDay": 514,
-    "timeWeek": 386,
+    "timeWeek": 430,
     "timeMonth": 343,
     "timeYear": 387,
     "dailyMinutesDown": {
@@ -193,7 +195,8 @@
       "2026-09-18": 254,
       "2026-09-23": 326,
       "2026-10-08": 65,
-      "2026-10-07": 472
+      "2026-10-07": 472,
+      "2026-12-19": 2
     }
   },
   {
@@ -201,15 +204,15 @@
     "url": "https://git.whitney.rip",
     "icon": "https://icons.duckduckgo.com/ip3/git.whitney.rip.ico",
     "slug": "pws-git",
-    "status": "up",
+    "status": "down",
     "uptime": "97.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.86%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.80%",
     "time": 444,
     "timeDay": 550,
-    "timeWeek": 417,
+    "timeWeek": 456,
     "timeMonth": 372,
     "timeYear": 431,
     "dailyMinutesDown": {
@@ -235,7 +238,8 @@
       "2026-08-27": 139,
       "2026-08-26": 405,
       "2026-09-02": 0,
-      "2026-09-01": 102
+      "2026-09-01": 102,
+      "2026-12-19": 2
     }
   },
   {
@@ -243,15 +247,15 @@
     "url": "https://images.whitney.rip",
     "icon": "https://icons.duckduckgo.com/ip3/images.whitney.rip.ico",
     "slug": "pws-photos",
-    "status": "up",
+    "status": "down",
     "uptime": "97.72%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.80%",
     "time": 372,
     "timeDay": 528,
-    "timeWeek": 411,
+    "timeWeek": 461,
     "timeMonth": 327,
     "timeYear": 355,
     "dailyMinutesDown": {
@@ -277,7 +281,8 @@
       "2026-08-27": 139,
       "2026-08-26": 401,
       "2026-09-02": 0,
-      "2026-09-01": 97
+      "2026-09-01": 97,
+      "2026-12-19": 2
     }
   },
   {
@@ -285,17 +290,17 @@
     "url": "https://recipes.whitney.rip",
     "icon": "https://icons.duckduckgo.com/ip3/recipes.whitney.rip.ico",
     "slug": "pws-recipes",
-    "status": "up",
+    "status": "down",
     "uptime": "97.73%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.89%",
+    "uptimeWeek": "99.98%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.82%",
-    "time": 378,
+    "time": 379,
     "timeDay": 470,
-    "timeWeek": 413,
+    "timeWeek": 462,
     "timeMonth": 355,
-    "timeYear": 373,
+    "timeYear": 374,
     "dailyMinutesDown": {
       "2026-03-17": 208,
       "2026-03-26": 153,
@@ -320,7 +325,8 @@
       "2026-09-02": 0,
       "2026-09-01": 92,
       "2026-11-13": 183,
-      "2026-11-12": 6
+      "2026-11-12": 6,
+      "2026-12-19": 2
     }
   },
   {
@@ -328,17 +334,17 @@
     "url": "https://grafana.whitney.rip",
     "icon": "https://icons.duckduckgo.com/ip3/grafana.whitney.rip.ico",
     "slug": "pws-grafana",
-    "status": "up",
+    "status": "down",
     "uptime": "97.74%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "96.86%",
     "time": 494,
     "timeDay": 518,
-    "timeWeek": 489,
+    "timeWeek": 524,
     "timeMonth": 442,
-    "timeYear": 496,
+    "timeYear": 497,
     "dailyMinutesDown": {
       "2026-03-17": 208,
       "2026-03-26": 153,
@@ -361,7 +367,8 @@
       "2026-06-11": 372,
       "2026-08-26": 276,
       "2026-09-02": 0,
-      "2026-09-01": 87
+      "2026-09-01": 87,
+      "2026-12-19": 1
     }
   },
   {
@@ -369,15 +376,15 @@
     "url": "https://jakeswestcoast.com",
     "icon": "https://icons.duckduckgo.com/ip3/jakeswestcoast.com.ico",
     "slug": "jakes-west-coast-site",
-    "status": "up",
-    "uptime": "82.14%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "status": "down",
+    "uptime": "82.16%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "81.26%",
     "time": 305,
     "timeDay": 192,
-    "timeWeek": 191,
+    "timeWeek": 212,
     "timeMonth": 198,
     "timeYear": 231,
     "dailyMinutesDown": {
@@ -470,7 +477,8 @@
       "2026-09-18": 254,
       "2026-09-23": 326,
       "2026-10-08": 65,
-      "2026-10-07": 472
+      "2026-10-07": 472,
+      "2026-12-19": 1
     }
   },
   {
@@ -479,14 +487,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/workouts.whitney.rip.ico",
     "slug": "pws-workouts",
     "status": "down",
-    "uptime": "93.33%",
+    "uptime": "93.04%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "51.22%",
-    "uptimeYear": "93.33%",
+    "uptimeMonth": "48.55%",
+    "uptimeYear": "93.04%",
     "time": 309,
     "timeDay": 140,
-    "timeWeek": 160,
+    "timeWeek": 178,
     "timeMonth": 242,
     "timeYear": 309,
     "dailyMinutesDown": {
@@ -502,7 +510,7 @@
       "2026-08-26": 266,
       "2026-09-02": 0,
       "2026-09-01": 77,
-      "2026-12-19": 264,
+      "2026-12-19": 1434,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
@@ -526,14 +534,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/apply.whitney.rip.ico",
     "slug": "pws-applications",
     "status": "down",
-    "uptime": "66.64%",
+    "uptime": "66.40%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
-    "uptimeYear": "66.64%",
+    "uptimeYear": "66.40%",
     "time": 288,
     "timeDay": 541,
-    "timeWeek": 212,
+    "timeWeek": 238,
     "timeMonth": 198,
     "timeYear": 288,
     "dailyMinutesDown": {
@@ -544,7 +552,7 @@
       "2026-08-26": 262,
       "2026-09-02": 0,
       "2026-09-01": 72,
-      "2026-12-19": 264,
+      "2026-12-19": 1434,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1440,
